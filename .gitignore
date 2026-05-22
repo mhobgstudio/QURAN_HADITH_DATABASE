@@ -1,0 +1,22 @@
+# Raw source data (can be re-downloaded from QURAN-NLP repo)
+QURAN-NLP/
+
+# Cloned repos
+hadith-json/
+Itqan/
+
+# Raw uncompressed CSV (compressed version tracked as .gz)
+hadith_DB.csv
+
+# Backups
+hadith_DB_v2_backup.csv
+hadith_DB_v3.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
