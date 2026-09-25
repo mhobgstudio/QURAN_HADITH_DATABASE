@@ -20,3 +20,28 @@ __pycache__/
 # OS
 .DS_Store
 Thumbs.db
+
+# Obsidian workspace (user-specific)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Python virtualenv (a whole interpreter tree -- binaries, cert bundles and
+# vendored packages; never source, and 300 MB of it)
+RAG/venv/
+venv/
+.venv/
+
+# Generated vector stores and caches (84 MB joblib, 21 MB parquet, FAISS index)
+RAG/data/vectors/
+*.joblib
+*.parquet
+*.index
+
+# Agent scratch state
+.swarm/
+.claude-flow/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
