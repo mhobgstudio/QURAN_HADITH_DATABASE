@@ -1,0 +1,518 @@
+QURAN AND HADITH QUOTE INDEX
+Islamic Bedtime Stories - all 79 stories in this collection
+============================================================
+
+Each story carries its own source words just before THE GENTLE LESSON:
+  FROM THE QURAN   - the Arabic verses, then the English translation
+  FROM THE SUNNAH  - the Arabic of the hadith, then its English
+A verse marked "A related verse:" is the closest Quranic companion to a
+story whose direct source is a hadith.
+
+TEXTS USED
+------------------------------------------------------------
+Quran, Arabic: the Uthmani text in Quran_DB.csv (this repository).
+Quran, English: The Clear Quran, Dr. Mustafa Khattab (text_en_primary).
+Hadith, Arabic and English: sunnah.com, whose numbering the stories follow.
+Nothing was paraphrased. Cuts are marked with an ellipsis and a note.
+
+THE BEDTIME DUAS IN FULL
+------------------------------------------------------------
+
+1. Ayat al-Kursi, recited before sleep. (Sahih al-Bukhari 2311)
+   The narration is long; the words taught are marked in the story's dua.
+  Al-Baqarah 2:255
+  ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ
+  Allah! There is no god ˹worthy of worship˺ except Him, the Ever-Living, All-Sustaining. Neither drowsiness nor sleep overtakes Him. To Him belongs whatever is in the heavens and whatever is on the earth. Who could possibly intercede with Him without His permission? He ˹fully˺ knows what is ahead of them and what is behind them, but no one can grasp any of His knowledge—except what He wills ˹to reveal˺. His Seat encompasses the heavens and the earth, and the preservation of both does not tire Him. For He is the Most High, the Greatest.
+
+2. The last two verses of Surah al-Baqarah. (Sahih al-Bukhari 5009)
+  حَدَّثَنَا أَبُو نُعَيْمٍ ، حَدَّثَنَا سُفْيَانُ ، عَنْ مَنْصُورٍ ، عَنْ إِبْرَاهِيمَ ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ ، عَنْ أَبِي مَسْعُودٍ ـ رضى الله عنه ـ قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏"‏ مَنْ قَرَأَ بِالآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ‏" ‏‏.‏
+  Narrated Abu Mas'ud: The Prophet (ﷺ) said, "If somebody recited the last two Verses of Surat Al-Baqara at night, that will be sufficient for him."
+
+  Al-Baqarah 2:285
+  ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَ ۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّن رُّسُلِهِۦ ۚ وَقَالُوا۟ سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ
+  The Messenger ˹firmly˺ believes in what has been revealed to him from his Lord, and so do the believers. They ˹all˺ believe in Allah, His angels, His Books, and His messengers. ˹They proclaim,˺ “We make no distinction between any of His messengers.” And they say, “We hear and obey. ˹We seek˺ Your forgiveness, our Lord! And to You ˹alone˺ is the final return.”
+
+  Al-Baqarah 2:286
+  لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ
+  Allah does not require of any soul more than what it can afford. All good will be for its own benefit, and all evil will be to its own loss. ˹The believers pray,˺ “Our Lord! Do not punish us if we forget or make a mistake. Our Lord! Do not place a burden on us like the one you placed on those before us. Our Lord! Do not burden us with what we cannot bear. Pardon us, forgive us, and have mercy on us. You are our ˹only˺ Guardian. So grant us victory over the disbelieving people.”
+
+3. The three Quls, blown into the palms. (Sahih al-Bukhari 5017)
+  حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ ، حَدَّثَنَا الْمُفَضَّلُ ، عَنْ عُقَيْلٍ ، عَنِ ابْنِ شِهَابٍ ، عَنْ عُرْوَةَ ، عَنْ عَائِشَةَ ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ كُلَّ لَيْلَةٍ جَمَعَ كَفَّيْهِ ثُمَّ نَفَثَ فِيهِمَا فَقَرَأَ فِيهِمَا ‏‏ {‏قُلْ هُوَ اللَّهُ أَحَدٌ‏} ‏ وَ‏‏ {‏قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ‏} ‏ وَ‏‏ {‏قُلْ أَعُوذُ بِرَبِّ النَّاسِ‏} ‏ ثُمَّ يَمْسَحُ بِهِمَا مَا اسْتَطَاعَ مِنْ جَسَدِهِ يَبْدَأُ بِهِمَا عَلَى رَأْسِهِ وَوَجْهِهِ وَمَا أَقْبَلَ مِنْ جَسَدِهِ يَفْعَلُ ذَلِكَ ثَلاَثَ مَرَّاتٍ‏.‏
+  Narrated 'Aisha: Whenever the Prophet (ﷺ) went to bed every night, he used to cup his hands together and blow over it after reciting Surat Al-Ikhlas, Surat Al-Falaq and Surat An-Nas, and then rub his hands over whatever parts of his body he was able to rub, starting with his head, face and front of his body. He used to do that three times.
+
+  Al-Ikhlas 112:1
+  قُلْ هُوَ ٱللَّهُ أَحَدٌ
+  Say, ˹O Prophet,˺ “He is Allah—One ˹and Indivisible˺;
+
+  Al-Ikhlas 112:2
+  ٱللَّهُ ٱلصَّمَدُ
+  Allah—the Sustainer ˹needed by all˺.
+
+  Al-Ikhlas 112:3
+  لَمْ يَلِدْ وَلَمْ يُولَدْ
+  He has never had offspring, nor was He born.
+
+  Al-Ikhlas 112:4
+  وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ
+  And there is none comparable to Him.”
+
+  Al-Falaq 113:1
+  قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ
+  Say, ˹O Prophet,˺ “I seek refuge in the Lord of the daybreak.
+
+  Al-Falaq 113:2
+  مِن شَرِّ مَا خَلَقَ
+  from the evil of whatever He has created,
+
+  Al-Falaq 113:3
+  وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ
+  and from the evil of the night when it grows dark,
+
+  Al-Falaq 113:4
+  وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ
+  and from the evil of those ˹witches casting spells by˺ blowing onto knots,
+
+  Al-Falaq 113:5
+  وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ
+  and from the evil of an envier when they envy.”
+
+  An-Nas 114:1
+  قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ
+  Say, ˹O Prophet,˺ “I seek refuge in the Lord of humankind,
+
+  An-Nas 114:2
+  مَلِكِ ٱلنَّاسِ
+  the Master of humankind,
+
+  An-Nas 114:3
+  إِلَٰهِ ٱلنَّاسِ
+  the God of humankind,
+
+  An-Nas 114:4
+  مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ
+  from the evil of the lurking whisperer—
+
+  An-Nas 114:5
+  ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ
+  who whispers into the hearts of humankind—
+
+  An-Nas 114:6
+  مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ
+  from among jinn and humankind.”
+
+4. Bismika Allahumma amutu wa ahya. (Sahih al-Bukhari 6324)
+  حَدَّثَنَا أَبُو نُعَيْمٍ ، حَدَّثَنَا سُفْيَانُ ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ ، عَنْ رِبْعِيِّ بْنِ حِرَاشٍ ، عَنْ حُذَيْفَةَ ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا أَرَادَ أَنْ يَنَامَ قَالَ ‏"‏ بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا ‏"‏‏.‏ وَإِذَا اسْتَيْقَظَ مِنْ مَنَامِهِ قَالَ ‏"‏ الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ ‏" ‏‏.‏
+  Narrated Hudhaifa: Whenever the Prophet (ﷺ) intended to go to bed, he would recite: "Bismika Allahumma amutu wa ahya (With Your name, O Allah, I die and I live)." And when he woke up from his sleep, he would say: "Al-hamdu lil-lahil-ladhi ahyana ba'da ma amatana; wa ilaihi an-nushur (All the Praises are for Allah Who has made us alive after He made us die (sleep) and unto Him is the Resurrection). "
+
+5. SubhanAllah 33, Alhamdulillah 33, Allahu Akbar 34. (Sahih al-Bukhari 3113; Sahih Muslim 2727)
+  حَدَّثَنَا بَدَلُ بْنُ الْمُحَبَّرِ ، أَخْبَرَنَا شُعْبَةُ ، قَالَ أَخْبَرَنِي الْحَكَمُ ، قَالَ سَمِعْتُ ابْنَ أَبِي لَيْلَى ، حَدَّثَنَا عَلِيٌّ ، أَنَّ فَاطِمَةَ ـ عَلَيْهَا السَّلاَمُ ـ اشْتَكَتْ مَا تَلْقَى مِنَ الرَّحَى مِمَّا تَطْحَنُ، فَبَلَغَهَا أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أُتِيَ بِسَبْىٍ، فَأَتَتْهُ تَسْأَلُهُ خَادِمًا فَلَمْ تُوَافِقْهُ، فَذَكَرَتْ لِعَائِشَةَ، فَجَاءَ النَّبِيُّ صلى الله عليه وسلم فَذَكَرَتْ ذَلِكَ عَائِشَةُ لَهُ، فَأَتَانَا وَقَدْ دَخَلْنَا مَضَاجِعَنَا، فَذَهَبْنَا لِنَقُومَ فَقَالَ ‏"‏ عَلَى مَكَانِكُمَا ‏"‏ حَتَّى وَجَدْتُ بَرْدَ قَدَمَيْهِ عَلَى صَدْرِي فَقَالَ ‏"‏ أَلاَ أَدُلُّكُمَا عَلَى خَيْرٍ مِمَّا سَأَلْتُمَاهُ ، إِذَا أَخَذْتُمَا مَضَاجِعَكُمَا فَكَبِّرَا اللَّهَ أَرْبَعًا وَثَلاَثِينَ، وَاحْمَدَا ثَلاَثًا وَثَلاَثِينَ، وَسَبِّحَا ثَلاَثًا وَثَلاَثِينَ، فَإِنَّ ذَلِكَ خَيْرٌ لَكُمَا مِمَّا سَأَلْتُمَاهُ ‏" ‏‏.‏
+  Narrated `Ali: Fatima complained of what she suffered from the hand mill and from grinding, when she got the news that some slave girls of the booty had been brought to Allah's Messenger (ﷺ). She went to him to ask for a maid-servant, but she could not find him, and told `Aisha of her need. When the Prophet (ﷺ) came, Aisha informed him of that. The Prophet (ﷺ) came to our house when we had gone to our beds. (On seeing the Prophet) we were going to get up, but he said, 'Keep at your places,' I felt the coolness of the Prophet's feet on my chest. Then he said, "Shall I tell you a thing which is better than what you asked me for? When you go to your beds, say: 'Allahu Akbar (i.e. Allah is Greater)' for 34 times, and 'Al hamdu Li llah (i.e. all the praises are for Allah)' for 33 times, and Subhan Allah (i.e. Glorified be Allah) for 33 times. This is better for you than what you have requested."
+
+6. Allahumma qini 'adhabaka yawma tab'athu 'ibadak. (Sunan Abu Dawud 5045; Jami' at-Tirmidhi 3398)
+  حَدَّثَنَا ابْنُ أَبِي عُمَرَ ، حَدَّثَنَا سُفْيَانُ ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ ، عَنْ رِبْعِيِّ بْنِ حِرَاشٍ ، عَنْ حُذَيْفَةَ بْنِ الْيَمَانِ ، رضى الله عنهما أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا أَرَادَ أَنْ يَنَامَ وَضَعَ يَدَهُ تَحْتَ رَأْسِهِ ثُمَّ قَالَ ‏"‏ اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَجْمَعُ عِبَادَكَ أَوْ تَبْعَثُ عِبَادَكَ ‏" ‏ ‏.‏ قَالَ هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏
+  Hudhaifah bin Al-Yaman (ra) narrated that: When the Prophet (ﷺ) would sleep, he would put his hand under his head then say: “O Allah, safeguard me from Your Punishment the Day You gather [Your slaves] (Allāhumma qinī `adhābaka yawma tajma`u [`ibādak])” or “you resurrect your slaves (tab`athu `ibādak).”
+
+7. Allahumma kama hassanta khalqi fa hassin khuluqi - the dua of the seven
+   lessons for little hearts. (Musnad Ahmad 3823, graded sahih by Al-Albani)
+   اللَّهُمَّ كَمَا حَسَّنْتَ خَلْقِي فَحَسِّنْ خُلُقِي
+   O Allah, just as You made my form beautiful, make my character beautiful.
+
+STORY-BY-STORY INDEX
+------------------------------------------------------------
+files (10)/80_sulayman_and_the_queen_of_sheba.txt
+  Sulayman and the Queen of Sheba
+  - Quran 27:29-44 (Surah an-Naml)
+
+files (10)/81_two_light_words.txt
+  Two Light Words
+  - Sahih al-Bukhari 6406
+  - Sahih Muslim 2694
+
+files (10)/82_the_prophet_who_kissed_his_grandson.txt
+  The Prophet Who Kissed His Grandson
+  - Sahih al-Bukhari 5997
+  - Sahih Muslim 2318
+
+files (10)/83_the_prophet_was_a_shepherd.txt
+  The Prophet Who Was a Shepherd
+  - Sahih al-Bukhari 2262
+
+files (10)/84_the_believers_affairs_are_all_good.txt
+  Everything Is Good for the Believer
+  - Sahih Muslim 2999
+
+files (10)/85_cleanliness_is_half_of_faith.txt
+  Cleanliness Is Half of Faith
+  - Sahih Muslim 223
+
+files (10)/86_charity_for_every_joint.txt
+  Charity for Every Joint
+  - Sahih al-Bukhari 2989
+  - Sahih Muslim 1009
+
+files (10)/87_when_allahs_help_comes.txt
+  When Allah's Help Comes
+  - Quran 110:1-3 (Surah an-Nasr)
+  - Sahih al-Bukhari 817
+  - Sahih Muslim 484
+
+files (11)/88_ibrahim_looks_at_the_stars.txt
+  Ibrahim Looks at the Stars
+  - Quran 6:75-79 (Surah al-An'am)
+
+files (11)/89_musa_and_the_burning_fire.txt
+  Musa and the Fire on the Mountain
+  - Quran 20:9-23 (Surah Ta-Ha)
+  - Quran 27:7-12 (Surah an-Naml)
+
+files (11)/90_musa_and_the_sea.txt
+  My Lord Is With Me
+  - Quran 26:60-67 (Surah ash-Shu'ara)
+  - Quran 20:77-78 (Surah Ta-Ha)
+
+files (11)/91_say_not_uff_to_your_parents.txt
+  Say Not "Uff" to Your Parents
+  - Quran 17:23-24 (Surah al-Isra)
+
+files (11)/92_the_lost_camel_and_the_joy_of_repentance.txt
+  The Lost Camel and Allah's Joy
+  - Sahih al-Bukhari 6308
+  - Sahih Muslim 2744
+
+files (11)/93_the_river_at_the_door.txt
+  The River at the Door
+  - Sahih al-Bukhari 528
+  - Sahih Muslim 667
+
+files (11)/94_jibril_and_the_neighbor.txt
+  Jibril and the Neighbor
+  - Sahih al-Bukhari 6014
+  - Sahih Muslim 2624
+
+files (11)/95_time_and_patience.txt
+  By Time
+  - Quran 103:1-3 (Surah al-Asr)
+
+files (12)/100_thank_the_people.txt
+  Thank the People
+  - Sunan Abi Dawud 4811
+  - Jami at-Tirmidhi 1954 (graded sahih by Al-Albani)
+
+files (12)/101_a_dua_for_the_sick.txt
+  A Dua for the Sick
+  - Sahih al-Bukhari 5675
+  - Sahih Muslim 2191
+
+files (12)/102_a_house_in_paradise.txt
+  A House in Paradise
+  - Sahih al-Bukhari 450
+  - Sahih Muslim 533
+
+files (12)/103_words_that_hurt.txt
+  Words That Hurt, Words That Heal
+  - Quran 49:11-12 (Surah al-Hujurat)
+
+files (12)/96_the_believers_are_like_one_body.txt
+  Like One Body
+  - Sahih al-Bukhari 6011
+  - Sahih Muslim 2586
+
+files (12)/97_strong_like_a_building.txt
+  Strong Like a Building
+  - Sahih al-Bukhari 481
+  - Sahih Muslim 2585
+
+files (12)/98_the_prophet_greets_the_children.txt
+  The Prophet Greets the Children
+  - Sahih al-Bukhari 6247
+  - Sahih Muslim 2168
+
+files (12)/99_the_prophet_helps_at_home.txt
+  The Prophet Helps at Home
+  - Sahih al-Bukhari 676
+
+files (13)/01_layla_and_the_quiz_pride.txt
+  Layla and the Big Quiz
+  - Sahih Muslim 91 (the hadith on pride and beauty)
+  - Quran 31:18 (Surah Luqman: do not turn your cheek away from people in pride)
+  - Quran 38:71-78 (Iblis refused to bow out of pride)
+
+files (13)/02_samir_and_the_new_bike_envy.txt
+  Samir and the New Bike
+  - Sahih al-Bukhari 6490; Sahih Muslim 2963 (look at those who have less)
+  - Sahih al-Bukhari 6064; Sahih Muslim 2559 (do not envy one another)
+  - Quran 4:32 (do not wish for what Allah has favored others with)
+  - Quran 113:5 (seeking refuge from the envier)
+
+files (13)/03_karim_and_the_broken_toy_anger.txt
+  Karim and the Broken Toy
+  - Sahih al-Bukhari 6116 (the man who asked for advice: 'Do not become angry')
+  - Sunan Abi Dawud 4782 (sit down, then lie down, if you are angry; graded sahih)
+  - Quran 3:134 (those who restrain their anger)
+
+files (13)/04_tariq_and_the_marbles_greed.txt
+  Tariq and the Marbles
+  - Sahih al-Bukhari 6436; Sahih Muslim 1048 (a valley of gold)
+  - Sahih al-Bukhari 6446; Sahih Muslim 1051 (true richness is a content heart)
+  - Quran 102:1-2 (Surah at-Takathur: competing for more)
+
+files (13)/05_dina_and_the_eid_feast_overeating.txt
+  Dina and the Eid Feast
+  - Jami at-Tirmidhi 2380; Sunan Ibn Majah 3349 (a third for food, a third for drink, a third for air; graded sahih by Al-Albani)
+  - Quran 7:31 (Surah al-A'raf: eat and drink but do not be excessive)
+
+files (13)/06_nadia_and_the_homework_laziness.txt
+  Nadia and the Unfinished Homework
+  - Sahih Muslim 2664 (the strong believer; work for what benefits you, ask Allah's help, do not give up)
+  - Sahih al-Bukhari 6369 (the dua seeking refuge from worry, laziness, and more)
+
+files (13)/07_hamid_and_the_unkind_words_modesty.txt
+  Hamid and the Unkind Words
+  - Sahih al-Bukhari 24; Sahih Muslim 36 (modesty is part of faith)
+  - Sahih al-Bukhari 6117; Sahih Muslim 37 (modesty brings only good)
+  - Sahih al-Bukhari 3562; Sahih Muslim 2320 (the Prophet ﷺ's modesty)
+
+files (4)/32_zakariyyas_quiet_dua.txt
+  Zakariyya's Quiet Dua
+  - Quran 19:2-11 (Surah Maryam)
+  - Quran 3:38-41 (Surah Al Imran)
+
+files (4)/33_musa_and_the_two_sisters.txt
+  Musa and the Two Sisters at the Well
+  - Quran 28:22-28 (Surah al-Qasas)
+
+files (4)/34_fatima_and_the_words_before_sleep.txt
+  Fatima and the Words Before Sleep
+  - Sahih al-Bukhari 3113
+  - Sahih Muslim 2727
+
+files (4)/35_the_tree_like_a_believer.txt
+  The Tree That Is Like a Believer
+  - Sahih al-Bukhari 61
+  - Sahih Muslim 2811
+
+files (4)/36_bismillah_before_eating.txt
+  Say Bismillah Before You Eat
+  - Sahih al-Bukhari 5376
+  - Sahih Muslim 2022
+
+files (4)/37_a_mothers_love_and_allahs_mercy.txt
+  A Mother's Love and Allah's Mercy
+  - Sahih al-Bukhari 5999
+  - Sahih Muslim 2754
+
+files (4)/38_ibn_abbas_and_the_special_words.txt
+  Young Ibn Abbas and the Special Words
+  - Jami at-Tirmidhi 2516 (graded sahih by Al-Albani)
+
+files (4)/39_dawud_and_jalut.txt
+  Young Dawud and the Mighty Jalut
+  - Quran 2:246-251 (Surah al-Baqarah)
+
+files (5)/40_the_seven_in_allahs_shade.txt
+  The Seven Who Will Be in Allah's Shade
+  - Sahih al-Bukhari 660
+  - Sahih Muslim 1031
+
+files (5)/41_khadijahs_comforting_words.txt
+  Khadijah's Comforting Words
+  - Sahih al-Bukhari 3
+  - Sahih Muslim 160
+
+files (5)/42_the_strong_one_who_stays_calm.txt
+  The Truly Strong Person
+  - Sahih al-Bukhari 6114
+  - Sahih Muslim 2609
+  - Sahih al-Bukhari 3282
+  - Sahih Muslim 2610 (the phrase to say when angry)
+
+files (5)/43_dawuds_way_of_praise.txt
+  Dawud's Way of Praise
+  - Quran 38:17-20 (Surah Sad)
+  - Sahih al-Bukhari 1131
+  - Sahih Muslim 1159
+
+files (5)/44_adam_and_the_names.txt
+  Adam and the Names
+  - Quran 2:30-37 (Surah al-Baqarah)
+  - Quran 7:19-23 (Surah al-A'raf), especially 7:23
+
+files (5)/45_abdur_rahman_and_the_market.txt
+  Abdur Rahman and the Market
+  - Sahih al-Bukhari 2048
+  - Sahih al-Bukhari 3780
+
+files (5)/46_abu_dharrs_stew.txt
+  Abu Dharr's Stew
+  - Sahih Muslim 2625b-c
+
+files (5)/47_hasan_and_the_date.txt
+  Little Hasan and the Date
+  - Sahih al-Bukhari 1485
+  - Sahih Muslim 1069
+
+files (6)/48_ibrahim_and_the_honored_guests.txt
+  Ibrahim and the Honored Guests
+  - Quran 51:24-30 (Surah adh-Dhariyat)
+  - Quran 11:69-73 (Surah Hud)
+
+files (6)/49_musas_dua_expand_my_chest.txt
+  Musa's Dua: Expand My Chest
+  - Quran 20:25-36 (Surah Ta-Ha)
+
+files (6)/50_the_table_from_heaven.txt
+  The Table from Heaven
+  - Quran 5:112-115 (Surah al-Ma'idah)
+
+files (6)/51_allah_has_not_forgotten_you.txt
+  Allah Has Not Forgotten You
+  - Quran 93:1-11 (Surah ad-Duha)
+
+files (6)/52_the_trader_who_forgave_debts.txt
+  The Man Who Overlooked Debts
+  - Sahih al-Bukhari 2078
+  - Sahih Muslim 1562
+
+files (6)/53_abu_talhas_beloved_garden.txt
+  Abu Talha's Beloved Garden
+  - Sahih al-Bukhari 1461
+  - Sahih Muslim 998
+  - Quran 3:92 (Surah Al Imran)
+
+files (6)/54_you_will_be_with_those_you_love.txt
+  You Will Be With Those You Love
+  - Sahih al-Bukhari 6167
+  - Sahih Muslim 2639
+
+files (6)/55_be_merciful_to_those_on_earth.txt
+  Be Merciful to Those on Earth
+  - Sunan Abi Dawud 4941
+  - Jami at-Tirmidhi 1924 (graded sahih by Al-Albani)
+
+files (7)/56_hajar_and_the_water_of_zamzam.txt
+  Hajar and the Water of Zamzam
+  - Sahih al-Bukhari 3364
+  - Quran 14:37 (Surah Ibrahim, Ibrahim's dua)
+
+files (7)/57_the_man_with_two_gardens.txt
+  The Man with Two Gardens
+  - Quran 18:32-44 (Surah al-Kahf)
+
+files (7)/58_the_man_who_loved_surah_ikhlas.txt
+  The Man Who Loved Surah al-Ikhlas
+  - Sahih al-Bukhari 7375
+  - Sahih Muslim 813
+
+files (7)/59_every_step_is_written.txt
+  Every Step Is Written
+  - Sahih Muslim 665
+  - Sahih al-Bukhari 655 (similar narration)
+
+files (7)/60_greet_everyone.txt
+  Greet Everyone with Peace
+  - Sahih al-Bukhari 12
+  - Sahih Muslim 39
+
+files (7)/61_your_mother_your_mother.txt
+  Your Mother, Your Mother, Your Mother
+  - Sahih al-Bukhari 5971
+  - Sahih Muslim 2548
+
+files (7)/62_speak_good_or_stay_quiet.txt
+  Speak Good or Stay Quiet
+  - Sahih al-Bukhari 6018
+  - Sahih Muslim 47
+
+files (7)/63_allah_fed_them_and_kept_them_safe.txt
+  Allah Fed Them and Kept Them Safe
+  - Quran 106:1-4 (Surah Quraysh)
+
+files (8)/64_yahya_gentle_and_dutiful.txt
+  Yahya, Gentle and Dutiful
+  - Quran 19:12-15 (Surah Maryam)
+
+files (8)/65_yaqubs_question_to_his_sons.txt
+  Yaqub's Last Question
+  - Quran 2:132-133 (Surah al-Baqarah)
+
+files (8)/66_with_hardship_comes_ease.txt
+  With Hardship Comes Ease
+  - Quran 94:1-8 (Surah ash-Sharh)
+
+files (8)/67_the_best_learn_and_teach_the_quran.txt
+  The Best of You
+  - Sahih al-Bukhari 5027
+
+files (8)/68_three_gifts_that_keep_giving.txt
+  Three Gifts That Keep Giving
+  - Sahih Muslim 1631
+
+files (8)/69_the_most_generous_in_ramadan.txt
+  The Most Generous in Ramadan
+  - Sahih al-Bukhari 6
+  - Sahih Muslim 2307
+
+files (8)/70_the_easier_choice.txt
+  The Easier Choice
+  - Sahih al-Bukhari 3560
+  - Sahih Muslim 2327
+  - Sahih al-Bukhari 69; Sahih Muslim 1734 (make things easy, give good news)
+
+files (8)/71_love_for_your_brother.txt
+  Love for Your Brother What You Love for Yourself
+  - Sahih al-Bukhari 13
+  - Sahih Muslim 45
+
+files (9)/72_the_gift_of_al_fatiha.txt
+  When We Say Al-Fatiha, Allah Answers
+  - Sahih Muslim 395 (hadith qudsi on Al-Fatiha)
+  - Quran 1:1-7 (Surah al-Fatiha)
+
+files (9)/73_the_prophet_and_the_ant.txt
+  The Prophet and the Ant
+  - Sahih al-Bukhari 3019
+  - Sahih Muslim 2241
+
+files (9)/74_the_tree_that_feeds_others.txt
+  The Tree That Feeds Others
+  - Sahih al-Bukhari 2320
+  - Sahih Muslim 1553
+
+files (9)/75_the_first_baby_born_in_madinah.txt
+  The First Baby Born in Madinah
+  - Sahih al-Bukhari 3909
+  - Sahih Muslim 2146
+
+files (9)/76_how_the_adhan_began.txt
+  How the Call to Prayer Began
+  - Sunan Abi Dawud 499
+  - Jami at-Tirmidhi 189 (graded sahih by Al-Albani)
+
+files (9)/77_allah_helps_those_who_help.txt
+  Allah Helps Those Who Help
+  - Sahih Muslim 2699
+
+files (9)/78_two_truthful_prophets.txt
+  Ismail and Idris, the Truthful
+  - Quran 19:54-55 (Surah Maryam), Ismail
+  - Quran 19:56-57 (Surah Maryam), Idris
+
+files (9)/79_the_best_is_the_most_god_fearing.txt
+  Different, but Equal
+  - Quran 49:13 (Surah al-Hujurat)
+
+EDITORIAL NOTES
+------------------------------------------------------------
+1. Set 6 cited Sahih al-Bukhari 3688 for "you will be with those you love";
+   on sunnah.com that page is a different narration, so it was corrected
+   to Sahih al-Bukhari 6167.
+2. Set 5 cited Sahih Muslim 2625 for the broth hadith; that entry's broth
+   narration is 2625b-2625c, so the citation was made precise.
+3. Sahih al-Bukhari 2272 (three men in the cave) has three supplications;
+   the second is not suitable for a bedtime reading, so the quoted text
+   stops before it and says so. The full narration is in the source.
+4. Quran_DB.csv English defects (a stray quote in 2:125, a missing clause
+   in 12:100) were repaired in the CSV itself; 2:125 is quoted correctly
+   from it here.
+5. Hadith numbering follows sunnah.com. Editions differ; verify in your
+   own copy and ask a trusted scholar when in doubt.
